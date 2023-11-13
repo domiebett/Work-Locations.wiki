@@ -8,5 +8,5 @@ Work Locations is a user-friendly tool crafted to streamline the management of y
 
 ## Getting started.
 
-Follow the  to setup and make the most of this tool.
+Follow the [Getting Started guide](https://github.com/domiebett/Work-Locations/wiki/Getting-Started) to setup and make the most of this tool.
 
